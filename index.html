@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Media Pembelajaran Otomotif</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f1f5f9;
+      color: #1e293b;
+    }
+
+    header {
+      background: #0f172a;
+      color: white;
+      text-align: center;
+      padding: 30px 15px;
+    }
+
+    nav {
+      background: #1e293b;
+      padding: 15px;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 10px;
+    }
+
+    .hero {
+      padding: 40px 20px;
+      text-align: center;
+      background: #dbeafe;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: auto;
+      padding: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 20px;
+      margin-bottom: 20px;
+      border-radius: 12px;
+      box-shadow: 0 3px 10px #00000010;
+    }
+
+    button {
+      background: #2563eb;
+      color: white;
+      border: none;
+      padding: 12px 18px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #1d4ed8;
+    }
+
+    footer {
+      background: #0f172a;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Media Pembelajaran Otomotif</h1>
+    <p>Belajar otomotif menjadi lebih mudah dan menarik</p>
+  </header>
+
+  <nav>
+    <a href="#beranda">Beranda</a>
+    <a href="#materi">Materi</a>
+    <a href="#kuis">Kuis</a>
+  </nav>
+
+  <section class="hero" id="beranda">
+    <h2>Selamat Datang!</h2>
+    <p>Pelajari dasar-dasar otomotif melalui website pembelajaran ini.</p>
+  </section>
+
+  <main class="container">
+
+    <section class="card" id="materi">
+      <h2>Materi Pembelajaran</h2>
+
+      <h3>1. Sistem Pelumasan</h3>
+      <p>
+        Sistem pelumasan berfungsi mengurangi gesekan antar komponen mesin,
+        membantu mendinginkan mesin, dan menjaga kebersihan komponen.
+      </p>
+
+      <h3>2. Sistem Pendinginan</h3>
+      <p>
+        Sistem pendinginan berfungsi menjaga suhu mesin agar tetap
+        berada pada kondisi kerja yang sesuai.
+      </p>
+
+      <h3>3. Sistem Pengereman</h3>
+      <p>
+        Sistem pengereman berfungsi mengurangi kecepatan kendaraan
+        dan menghentikan kendaraan secara aman.
+      </p>
+    </section>
+
+    <section class="card" id="kuis">
+      <h2>Kuis Pembelajaran</h2>
+      <p>Apakah fungsi utama sistem pelumasan mesin?</p>
+
+      <button onclick="jawab('A')">
+        A. Menambah kecepatan kendaraan
+      </button>
+
+      <br><br>
+
+      <button onclick="jawab('B')">
+        B. Mengurangi gesekan komponen
+      </button>
+
+      <br><br>
+
+      <button onclick="jawab('C')">
+        C. Mengatur lampu kendaraan
+      </button>
+
+      <p id="hasil"></p>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Media Pembelajaran | Dibuat menggunakan GitHub Pages</p>
+  </footer>
+
+  <script>
+    function jawab(pilihan) {
+      const hasil = document.getElementById("hasil");
+
+      if (pilihan === "B") {
+        hasil.innerHTML = "Benar! Sistem pelumasan mengurangi gesekan.";
+        hasil.style.color = "green";
+      } else {
+        hasil.innerHTML = "Belum tepat. Silakan coba lagi!";
+        hasil.style.color = "red";
+      }
+    }
+  </script>
+
+</body>
+</html>
